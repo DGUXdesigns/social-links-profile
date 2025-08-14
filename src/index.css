@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*,
+::before,
+::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Colors */
+  --grey-900: #141414;
+  --grey-800: #1f1f1f;
+  --grey-700: #333333;
+  --green: #c4f82a;
+  --white: #ffffff;
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 0.75rem;
+  --space-lg: 1rem;
+  --space-xl: 1.5rem;
+  --space-xxl: 2.5rem;
+
+  /* Typography */
+  font-family: 'Inter', sans-serif;
+  --font-bold: 700;
+  --font-semibold: 600;
+  --font-regular: 400;
+  --line-height: 150%;
+}
+
+body {
+  background: var(--grey-900);
+  color: var(--white);
+}
+
+h1 {
+  font-size: 1.5rem;
+  line-height: var(--line-height);
+  font-weight: var(--font-semibold);
+}
+
+p {
+  font-size: 0.875rem;
+  line-height: var(--line-height);
+}
+
+.text-regular {
+  font-size: 0.875rem;
+  font-weight: var(--font-regular);
+  line-height: var(--line-height);
+}
+
+.text-bold {
+  font-size: 0.875rem;
+  font-weight: var(--font-bold);
+  line-height: var(--line-height);
+  color: var(--green);
+}
+
+.avatar {
+  width: 5.5rem;
+  height: 5.5rem;
+  border-radius: 50%;
+}
+
+.button-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  width: 100%;
+}
+
+.button {
+  height: 2.813rem;
+  width: 100%;
+  border-radius: 0.5rem;
+  padding: var(--space-md);
+  color: var(--white);
+  background-color: var(--grey-700);
+  border: none;
+  cursor: pointer;
+  transition: color 0.3s ease, background-color 0.3s ease;
+  font-weight: var(--font-bold);
+}
+
+.button:hover {
+  color: var(--grey-900);
+  background-color: var(--green);
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+  padding: clamp(var(--space-xl), 4vw, var(--space-xxl));
+  background-color: var(--grey-800);
+  border-radius: 0.75rem;
+  align-items: center;
+  justify-content: center;
+  width: clamp(18.75rem, 100%, 24rem);
+  text-align: center;
+}
